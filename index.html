@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lịch trình Đà Nẵng 4 ngày 3 đêm</title>
 <meta name="description" content="Lịch trình Đà Nẵng – Huế – Hội An 4 ngày 3 đêm · Da Nang, Hue & Hoi An 4-day itinerary">
 <meta property="og:title" content="Lịch trình Đà Nẵng 4 ngày 3 đêm">
@@ -33,6 +33,32 @@ a{color:#0E7C86}a:hover{color:#0B3D4C}
 .pill{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;color:#0B3D4C;border:1px solid #D3E3E6}
 </style>
 
+<style id="mobile-fixes">
+/* Mobile fixes, added on top of the design at build time */
+@media (max-width: 600px) {
+  #dc-root > div { padding: 16px 12px 92px !important; }
+  #dc-root header.hero { padding: 28px 20px 60px !important; min-height: 0 !important; border-radius: 20px !important; }
+  #dc-root header.hero h1 { font-size: 34px !important; }
+  #dc-root nav[aria-label] { grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+  #dc-root nav[aria-label] > button { padding: 12px !important; min-height: 0 !important; border-radius: 14px !important; }
+  #dc-root nav[aria-label] > button > div:nth-child(1) { font-size: 10px !important; letter-spacing: .04em !important; }
+  #dc-root nav[aria-label] > button > div:nth-child(2) { font-size: 15px !important; line-height: 1.25 !important; }
+  #dc-root nav[aria-label] > button > div:nth-child(3) { font-size: 12px !important; }
+  #dc-root .row { gap: 8px; }
+  #dc-root .tm { width: 40px; font-size: 13px; }
+  #dc-root .card { padding: 12px 14px; }
+  #dc-root .card[style*="display: flex"] { flex-direction: column !important; gap: 10px !important; }
+  #dc-root .card [data-picture-slot][style*="width: 120px"] { width: 100% !important; height: 170px !important; order: -1; }
+  #dc-root [data-picture-slot][style*="height: 240px"] { height: 190px !important; }
+  #dc-root .box { padding: 16px; }
+  #dc-root button[aria-pressed] { right: 12px !important; bottom: calc(12px + env(safe-area-inset-bottom)) !important; width: 48px !important; height: 48px !important; padding: 0 !important; justify-content: center !important; font-size: 0 !important; gap: 0 !important; }
+  #dc-root [role=dialog] { padding: 12px !important; }
+  #dc-root [role=dialog] > div:nth-child(3) { gap: 0 !important; }
+  #dc-root [role=dialog] > div:nth-child(3) > button { position: absolute !important; z-index: 2; top: 50%; transform: translateY(-50%); background: rgba(6,20,26,.55) !important; }
+  #dc-root [role=dialog] > div:nth-child(3) > button:first-child { left: 4px; }
+  #dc-root [role=dialog] > div:nth-child(3) > button:last-child { right: 4px; }
+}
+</style>
 </head>
 <body>
 <div id="dc-root">
